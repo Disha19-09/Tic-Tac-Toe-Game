@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="logo">🌸</div>
+        <div>
+          <h1>Tic Tac Toe</h1>
+          <p class="tag">Welcome To Disha's Tic Tac Toe</p>
+          <p class="tag">Soft • Cute • Fun</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="modeBtn" class="btn ghost">Mode: Human vs Human</button>
+        <button id="restartBtn" class="btn">Restart</button>
+      </div>
+    </header>
+
+    <!-- Game Section -->
+    <section class="card game">
+      <h2>Play</h2>
+      <p class="hint">Click any empty tile to place X or O. First to align 3 wins! 💖</p>
+
+      <div class="gamecontainer">
+        <!-- 3x3 grid -->
+        <div class="box"><span class="boxtext"></span></div>
+        <div class="box"><span class="boxtext"></span></div>
+        <div class="box"><span class="boxtext"></span></div>
+        <div class="box"><span class="boxtext"></span></div>
+        <div class="box"><span class="boxtext"></span></div>
+        <div class="box"><span class="boxtext"></span></div>
+        <div class="box"><span class="boxtext"></span></div>
+        <div class="box"><span class="boxtext"></span></div>
+        <div class="box"><span class="boxtext"></span></div>
+      </div>
+
+      <!-- Status -->
+      <div class="status">
+        <div class="player-pill">
+          <div class="dot" id="turnDot"></div>
+          <div>
+            <div id="turnText" class="turn-text">X's Turn</div>
+            <div class="small" id="subText">Player 1: X</div>
+          </div>
+        </div>
+        <div class="small" id="resultText">Good luck! 🌸</div>
+      </div>
+    </section>
+
+    <!-- Sidebar -->
+    <aside class="meta">
+      <div class="card scoreboard">
+        <div class="score">
+          <h3>X Wins</h3>
+          <p id="xScore">0</p>
+        </div>
+        <div class="score">
+          <h3>O Wins</h3>
+          <p id="oScore">0</p>
+        </div>
+        <div class="score">
+          <h3>Draws</h3>
+          <p id="dScore">0</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Options</h3>
+        <div class="options">
+          <button id="undoBtn" class="btn ghost">Undo</button>
+          <button id="resetScoresBtn" class="btn">Reset Scores</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Footer -->
+    <footer class="note">Made by Disha with a lot of ♥</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

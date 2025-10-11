@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  color: #5a2d4a;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff5fa;
+}
+
+/* Container layout */
+.container {
+  width: min(980px, 96%);
+  display: grid;
+  grid-template-columns: 420px 1fr; 
+  gap: 18px;
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(255,143,192,0.18);
+  align-items: start;
+}
+
+/* Header */
+.app-header {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background-color: #ffd9ec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+}
+
+.tag {
+  margin: 0;
+  font-size: 12px;
+  color: gray;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background-color: #ee80b7;
+  color: white;
+  font-weight: 600;
+  box-shadow: 0 8px 18px rgba(255,143,192,0.25);
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(255,143,192,0.35);
+}
+
+.btn.ghost {
+  background: #ee80b7;
+  border: 1px solid rgba(255,143,192,0.25);
+}
+
+/* Cards */
+.card {
+  background-color: #ffd9ec;
+  padding: 14px;
+  border-radius: 12px;
+  margin: 5px;
+}
+
+.gamecontainer {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  grid-template-rows: repeat(3, 120px);
+  gap: 10px;
+  justify-content: center;
+  margin: 15px auto;
+}
+
+.box {
+  border: 2px solid black;
+  border-radius: 5%;
+  font-size: 3rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+
+
+/* Scoreboard */
+.scoreboard {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.score p {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+/* Footer */
+.note {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 18px;
+  color: gray;
+}
+
+@media (max-width: 768px) {
+  .gamecontainer {
+    grid-template-columns: repeat(3, 80px);
+    grid-template-rows: repeat(3, 80px);
+  }
+  .box {
+    font-size: 2rem;
+  }
+}
+
+
+
